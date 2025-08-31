@@ -41,7 +41,7 @@ const ResumePage = () => {
       {
         company: "ConvexTech",
         position: "Backend Developer",
-        duration: "Feb 2024 - Present",
+        duration: "Feb 2024 - June 2025",
       },
       {
         company: "Systems Limited",
@@ -180,7 +180,7 @@ const ResumePage = () => {
     info: [
       { fieldName: "Name", fieldValue: "Ahmad Siddiqui" },
       { fieldName: "Phone", fieldValue: "+92 3097890103" },
-      { fieldName: "Experience", fieldValue: "2+ Years" },
+      { fieldName: "Experience", fieldValue: "3+ Years" },
       { fieldName: "Skype", fieldValue: "live:.cid.aceb7e8d928e1874" },
       { fieldName: "Nationality", fieldValue: "Pakistani" },
       { fieldName: "Email", fieldValue: "reachahmadsiddiqui@gmail.com" },
